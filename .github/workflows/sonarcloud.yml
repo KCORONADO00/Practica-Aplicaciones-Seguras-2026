@@ -14,7 +14,7 @@ jobs:
   name: Análisis SAST
   runs-on: ubuntu-latest
   steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v6
       with:
         fetch-depth: 0 # historial completo para un análisis más preciso
     - name: SonarQube Cloud Scan
