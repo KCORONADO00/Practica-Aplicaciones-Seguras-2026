@@ -3,7 +3,7 @@ import sqlite3
 from fastapi import FastAPI, HTTPException
 
 app = FastAPI(title="Aplicaciones Seguras UTP")
-
+#Prueba con el segundo usuario: Kevin Coronado
 
 def build_catalog():
     with sqlite3.connect(":memory:") as database:
